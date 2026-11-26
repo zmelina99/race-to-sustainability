@@ -1,20 +1,21 @@
 {
-    "name": "car-racer",
-    "version": "1.0.0",
-    "description": "Car Racing Game in JS",
-    "main": "index.html",
-    "scripts": {
-      "test": "echo \"Error: no test specified\" && exit 1",
-      "start": "node game.js"
-    },
-    "repository": {
-      "type": "git",
-      "url": "git+https://github.com/shivamjain1/Car-Racer-Vanilla-JS.git"
-    },
-    "author": "",
-    "license": "ISC",
-    "bugs": {
-      "url": "https://github.com/shivamjain1/Car-Racer-Vanilla-JS/issues"
-    },
-    "homepage": "https://github.com/shivamjain1/Car-Racer-Vanilla-JS#readme"
+  "name": "race-to-sustainability",
+  "version": "2.0.0",
+  "description": "A car racing game about choosing sustainable energy over fossil fuels, built with React and Vite",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.7.0",
+    "vite": "^6.4.6"
   }
+}
